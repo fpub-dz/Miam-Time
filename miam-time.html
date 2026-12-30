@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Miam Time — مطعم ومقهى في البويرة</title>
+<meta name="claude:search" content="موقع تعريفي بالعربية لمطعم ومقهى Miam Time في البويرة. يعرض أوقات العمل وحالة الفتح والمنيو ومساعد الحجز بالهاتف والموقع على الخريطة.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark + Unslop · custom · quiet page, one bright element: the opening-hours clock */
+:root{--bg:#faf8f5;--card:#f1ede7;--ink:#1d1a17;--mute:#6d665e;--line:#e3ded6;--acc:#e8591a;--onacc:#1d1a17;--f:'Alexandria',Tahoma,sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141210;--card:#1e1b18;--ink:#f4f0ea;--mute:#a69e94;--line:#302b26;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#141210;--card:#1e1b18;--ink:#f4f0ea;--mute:#a69e94;--line:#302b26;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.8 var(--f)}
+.w{max-width:1040px;margin-inline:auto;padding-inline:24px}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding-block:20px;font-size:.9rem}
+nav b{font-size:1.2rem;font-weight:600;margin-inline-end:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:600;line-height:1.35;overflow-wrap:break-word;min-width:0}
+h1{font-size:clamp(2.6rem,7vw,4.5rem);margin-bottom:16px}
+h2{font-size:1.75rem;margin-bottom:24px}
+h3{font-size:1.1rem}
+p{color:var(--mute)}
+section{padding-block:64px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:48px;align-items:center}
+#hours{align-items:start}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{background:var(--acc);color:var(--onacc);border:1px solid var(--acc);border-radius:12px;padding:12px 24px;font:500 1rem var(--f);cursor:pointer}
+.alt{background:none;color:var(--ink);border-color:var(--line)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.clock{width:min(100%,360px);aspect-ratio:1;margin:auto;border-radius:50%;display:grid;place-items:center;position:relative}
+.clock::after{content:"";position:absolute;inset:22px;border-radius:50%;background:var(--bg)}
+.clock div{position:relative;z-index:1;text-align:center}
+.clock strong{display:block;font-size:clamp(2.6rem,9vw,4rem);font-weight:500;direction:ltr;font-variant-numeric:tabular-nums}
+.card{background:var(--card);border-radius:20px;padding:32px}
+.row{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:12px 0;font-variant-numeric:tabular-nums}
+.today{font-weight:600;border-color:var(--acc)}
+form{display:grid;gap:16px;margin-bottom:16px}
+input{width:100%;margin-top:4px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:1rem var(--f)}
+footer{border-top:1px solid var(--line);padding-block:32px;color:var(--mute)}
+.menu{columns:2 300px;column-gap:24px;margin-bottom:16px}
+details{break-inside:avoid;margin-bottom:24px;padding:20px 24px!important}
+summary{cursor:pointer;font-weight:600;font-size:1.1rem}
+.menu .row{gap:16px;font-size:.92rem}.menu .row span{white-space:nowrap;font-weight:500}
+</style>
+</head>
+<body>
+<nav class="w"><b dir="ltr">Miam Time</b><a href="#menu">المنيو</a><a href="#hours">أوقات العمل</a><a href="#book">الحجز</a><a href="#where">موقعنا</a></nav>
+<header class="w"><section class="two">
+<div><h1>جعت؟ حان وقت ميام</h1><p>مطعم ومقهى في فندق صوفي بالبويرة.</p>
+<div class="acts"><a class="btn" href="tel:+21326735357">اتصل بنا</a><a class="btn alt" href="#menu">شاهد المنيو</a></div></div>
+<div class="clock" id="clock"><div><strong id="time">11:00</strong><p id="state">من 11:00 إلى 23:00</p></div></div>
+</section></header>
+<main>
+<section class="w" id="menu"><h2>المنيو</h2>
+<div class="menu"><details class="card" open><summary>اللحوم والدجاج</summary><div class="row"><bdi>Émincé de poulet aux champignons</bdi><span>1300 دج</span></div><div class="row"><bdi>Crispy pané</bdi><span>1100 دج</span></div><div class="row"><bdi>Dinde fourrée aux 4 fromages</bdi><span>950 دج</span></div><div class="row"><bdi>Cordon bleu</bdi><span>1200 دج</span></div><div class="row"><bdi>Escalope de poulet grillée</bdi><span>850 دج</span></div><div class="row"><bdi>Escalope de poulet à la crème</bdi><span>1100 دج</span></div><div class="row"><bdi>Entrecôte</bdi><span>1200 دج</span></div><div class="row"><bdi>Filet de bœuf</bdi><span>1800 دج</span></div><div class="row"><bdi>Steak de bœuf</bdi><span>1000 دج</span></div><div class="row"><bdi>Steak haché</bdi><span>600 دج</span></div></details>
+<details class="card" open><summary>البيتزا</summary><div class="row"><bdi>Pizza Marguerite</bdi><span>400 دج</span></div><div class="row"><bdi>Pizza Napolitaine</bdi><span>600 دج</span></div><div class="row"><bdi>Pizza Végétarienne</bdi><span>600 دج</span></div><div class="row"><bdi>Pizza Poulet</bdi><span>500 دج</span></div><div class="row"><bdi>Pizza Viande</bdi><span>600 دج</span></div></details>
+<details class="card"><summary>البرغر والبانيني</summary><div class="row"><bdi>Classic burger</bdi><span>400 دج</span></div><div class="row"><bdi>Big burger double viande</bdi><span>600 دج</span></div><div class="row"><bdi>Chicken burger</bdi><span>400 دج</span></div><div class="row"><bdi>Big chicken burger</bdi><span>550 دج</span></div><div class="row"><bdi>Miam burger</bdi><span>700 دج</span></div><div class="row"><bdi>Panini viande</bdi><span>400 دج</span></div><div class="row"><bdi>Panini poulet</bdi><span>350 دج</span></div><div class="row"><bdi>Panini 3 fromages</bdi><span>400 دج</span></div></details>
+<details class="card"><summary>المعكرونة</summary><div class="row"><bdi>Spaghetti bolognaise</bdi><span>800 دج</span></div><div class="row"><bdi>Tagliatelle carbonara</bdi><span>800 دج</span></div><div class="row"><bdi>Penne aux 4 fromages</bdi><span>800 دج</span></div><div class="row"><bdi>Penne à l’arrabbiata</bdi><span>600 دج</span></div></details>
+<details class="card"><summary>الحلويات</summary><div class="row"><bdi>Tiramisu</bdi><span>300 دج</span></div><div class="row"><bdi>Mousse au chocolat</bdi><span>300 دج</span></div><div class="row"><bdi>Fondant au chocolat</bdi><span>300 دج</span></div><div class="row"><bdi>Crème brûlée</bdi><span>300 دج</span></div><div class="row"><bdi>Cheesecake Oreo</bdi><span>300 دج</span></div><div class="row"><bdi>Cheesecake Lotus</bdi><span>300 دج</span></div><div class="row"><bdi>Salade de fruits</bdi><span>300 دج</span></div></details>
+<details class="card"><summary>الكريب</summary><div class="row"><bdi>Crêpe Nutella</bdi><span>300 دج</span></div><div class="row"><bdi>Crêpe au miel</bdi><span>300 دج</span></div><div class="row"><bdi>Crêpe à la confiture</bdi><span>300 دج</span></div><div class="row"><bdi>Crêpe banane</bdi><span>450 دج</span></div><div class="row"><bdi>Crêpe aux fruits</bdi><span>650 دج</span></div><div class="row"><bdi>Crêpe Miam</bdi><span>800 دج</span></div></details>
+</div>
+<p>أسعار التوصيل حسب ما نُشر على WinNaklou بتاريخ 26 أكتوبر 2026، وقد تختلف في المطعم.</p></section>
+<section class="w two" id="hours">
+<div><h2>أوقات العمل</h2><div id="list"></div></div>
+<div id="book" class="card"><h2>حضّر حجزك</h2>
+<form id="f">
+<label>الاسم<input id="n" required></label>
+<label>عدد الأشخاص<input id="p" type="number" min="1" value="2" required></label>
+<label>اليوم والساعة<input id="d" type="datetime-local" required></label>
+<button class="btn">جهّز الطلب</button>
+</form>
+<p id="out" aria-live="polite"></p></div>
+</section>
+<section class="w" id="where"><h2>موقعنا والتواصل</h2>
+<p>فندق صوفي، الشارع الكبير (Grand Boulevard)، مقابل الجامعة ومجلس القضاء، البويرة.</p>
+<p>مأكولات، بيتزا، مشويات، مثلجات ومقهى. في المطعم، للأخذ، أو بالتوصيل.</p>
+<p>الثابت: <a href="tel:+21326735357"><bdi dir="ltr">026 73 53 57</bdi></a><br>المحمول: <a href="tel:+213778059813"><bdi dir="ltr">0778 05 98 13</bdi></a></p>
+<div class="acts"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Miam+Time+Bouira&query_place_id=ChIJby4zXUcvjBIRmW9oVadW49Q">افتح الخريطة</a><a class="btn alt" target="_blank" rel="noopener" href="https://www.instagram.com/miam._.time/">إنستغرام</a><a class="btn alt" target="_blank" rel="noopener" href="https://www.facebook.com/p/Miam-Time-food-and-coffee-100070541742411/">فيسبوك</a></div></section>
+</main>
+<footer class="w"><b dir="ltr">Miam Time Food and Coffee</b><br>البويرة</footer>
+<script>
+const days=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Algiers'}));
+const t=now.getDay(),h=now.getHours(),open=d=>d===5?16:11;
+const tick=()=>{const c=new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Algiers'})),H=c.getHours(),o=open(c.getDay());
+document.getElementById('time').textContent=String(H).padStart(2,'0')+':'+String(c.getMinutes()).padStart(2,'0');
+document.getElementById('state').textContent=H>=o&&H<23?'مفتوح الآن حتى 23:00':H<o?`نفتح اليوم على ${o}:00`:'مغلق الآن';
+const a=o*15,b=23*15;document.getElementById('clock').style.background=`conic-gradient(var(--line) ${a}deg,var(--acc) ${a}deg ${b}deg,var(--line) ${b}deg)`};
+tick();setInterval(tick,30000);
+document.getElementById('list').innerHTML=[6,0,1,2,3,4,5].map(d=>`<div class="row${d===t?' today':''}"><span>${days[d]}</span><span dir="ltr">${open(d)}:00 – 23:00</span></div>`).join('');
+document.getElementById('f').onsubmit=e=>{e.preventDefault();
+const n=document.getElementById('n').value,p=document.getElementById('p').value,d=new Date(document.getElementById('d').value),o=document.getElementById('out');
+if(d.getHours()<open(d.getDay())||d.getHours()>=23){o.textContent='المطعم مغلق في هذا الوقت، اختر ساعة أخرى.';return}
+o.textContent=`لم يُرسل الحجز بعد. اتصل على 026 73 53 57 وقل: حجز باسم ${n}، عدد الأشخاص ${p}، يوم ${days[d.getDay()]} ${d.getDate()}/${d.getMonth()+1} على الساعة ${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')}.`};
+</script>
+</body>
+</html>
